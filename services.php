@@ -175,13 +175,5 @@ a {
 
 </body>
 
-</html><p class="home">
-
-    <a href="index.php">Go to Home</a>
-
-</p>
-
-</body>
-
 </html>
     
