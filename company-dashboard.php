@@ -50,7 +50,9 @@ button {
     cursor: pointer;
 }
 </style>
+</head>
 
+<body>
 <h1>Company Portal</h1>
 <nav>
 <a href="index.php">Home</a>
@@ -84,3 +86,5 @@ button {
     <p>View your company revenue.</p>
     <button>View Revenue</button>
 </div>
+</body>
+</html>

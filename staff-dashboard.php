@@ -47,6 +47,9 @@ button {
     cursor: pointer;
 }
 </style>
+</head>
+
+<body>
 
 <h1>Staff Portal</h1>
 <nav>
@@ -73,3 +76,6 @@ button {
     <p>Update the washing status.</p>
     <button>Update Status</button>
 </div>
+
+</body>
+</html>

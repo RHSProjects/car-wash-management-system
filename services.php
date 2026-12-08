@@ -49,42 +49,139 @@ a {
 <body>
 
 <header>
+
     <h1>Our Car Wash Services</h1>
+
+    <p>Choose Your Preferred Car Wash Company</p>
+
 </header>
+<div class="company">
 
-<div class="services">
+    <h2>Premium</h2>
 
     <div class="service">
-        <h2>Exterior Wash</h2>
+        <h3>Exterior Wash</h3>
         <p>Cleaning the outside of your car.</p>
-        <p>Price: 200 ETB</p>
-       <a href="booking.php?service=Exterior%20Wash">
-    <button>Book Now</button>
-      </a>
-    </div>
+        <p class="price">200 ETB</p>
 
-    <div class="service">
-        <h2>Interior Cleaning</h2>
-        <p>Cleaning seats and the dashboard.</p>
-        <p>Price: 250 ETB</p>
-        <a href="booking.php?service=Interior%20Cleaning">
-    <button>Book Now</button>
+        <a href="booking.php?company=Premium&service=Exterior%20Wash">
+            <button>Book Now</button>
         </a>
     </div>
 
     <div class="service">
-        <h2>Full Car Wash</h2>
+        <h3>Interior Cleaning</h3>
+        <p>Cleaning seats and dashboard.</p>
+        <p class="price">250 ETB</p>
+
+        <a href="booking.php?company=Premium&service=Interior%20Cleaning">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+    <div class="service">
+        <h3>Full Car Wash</h3>
         <p>Complete interior and exterior cleaning.</p>
-        <p>Price: 400 ETB</p>
-        <a href="booking.php?service=Full%20Car%20Wash">
-    <button>Book Now</button>
+        <p class="price">400 ETB</p>
+
+        <a href="booking.php?company=Premium&service=Full%20Car%20Wash">
+            <button>Book Now</button>
         </a>
     </div>
 
 </div>
-<p style="text-align:center;">
-   <a href="index.php">Go to Home</a>
-</p>
-</body>
-</html>
 
+
+
+<div class="company">
+
+    <h2>Smart</h2>
+
+    <div class="service">
+        <h3>Exterior Wash</h3>
+        <p>Cleaning the outside of your car.</p>
+        <p class="price">250 ETB</p>
+
+        <a href="booking.php?company=Smart&service=Exterior%20Wash">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+    <div class="service">
+        <h3>Interior Cleaning</h3>
+        <p>Cleaning seats and dashboard.</p>
+        <p class="price">300 ETB</p>
+
+        <a href="booking.php?company=Smart&service=Interior%20Cleaning">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+    <div class="service">
+        <h3>Full Car Wash</h3>
+        <p>Complete interior and exterior cleaning.</p>
+        <p class="price">450 ETB</p>
+
+        <a href="booking.php?company=Smart&service=Full%20Car%20Wash">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+</div>
+
+
+
+<div class="company">
+
+    <h2>Royal</h2>
+
+    <div class="service">
+        <h3>Exterior Wash</h3>
+        <p>Cleaning the outside of your car.</p>
+        <p class="price">300 ETB</p>
+
+        <a href="booking.php?company=Royal&service=Exterior%20Wash">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+    <div class="service">
+        <h3>Interior Cleaning</h3>
+        <p>Cleaning seats and dashboard.</p>
+        <p class="price">350 ETB</p>
+
+        <a href="booking.php?company=Royal&service=Interior%20Cleaning">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+    <div class="service">
+        <h3>Full Car Wash</h3>
+        <p>Complete interior and exterior cleaning.</p>
+        <p class="price">500 ETB</p>
+
+        <a href="booking.php?company=Royal&service=Full%20Car%20Wash">
+            <button>Book Now</button>
+        </a>
+    </div>
+
+</div>
+
+<p class="home">
+
+    <a href="index.php">Go to Home</a>
+
+</p>
+
+</body>
+
+</html><p class="home">
+
+    <a href="index.php">Go to Home</a>
+
+</p>
+
+</body>
+
+</html>
+    
