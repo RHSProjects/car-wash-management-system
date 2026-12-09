@@ -1,7 +1,8 @@
  car-wash-management-system
  
 A web application for managing car wash services, customer bookings, appointments, and payments. 
-Actors and Their Roles
+
+          Actors and Their Roles
 
 1. Customer
 Register and log in.
@@ -50,7 +51,7 @@ View overall platform revenue.
 
 * System Users
 1. Customer: Registers, logs in, searches for car wash companies, views services, and books appointments.
-2. Car Wash Company:** Registers its business, manages services, and handles customer bookings and revenue.
+2. Car Wash Company: Registers its business, manages services, and handles customer bookings and revenue.
 3. Administrator: Manages the overall system, customers, and registered car wash companies.
 
 * Technologies Used
