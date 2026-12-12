@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Car Wash Management System</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial;
+
+            margin: 0;
+
+            background-color: #f2f2f2;
+
+        }
+
+        header {
+
+            background-color: #222222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+
+        }
+
+        nav {
+
+            background-color: #333333;
+
+            text-align: center;
+
+            padding: 15px;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin: 10px;
+
+        }
+
+        nav a:hover {
+
+            color: gold;
+
+        }
+
+        .welcome {
+
+            background-color: white;
+
+            text-align: center;
+
+            padding: 40px;
+
+        }
+
+        .companies {
+
+            text-align: center;
+
+            padding: 20px;
+
+        }
+
+        .company {
+
+            display: inline-block;
+
+            background-color: white;
+
+            width: 280px;
+
+            padding: 20px;
+
+            margin: 15px;
+
+            border-radius: 8px;
+
+        }
+
+        .price {
+
+            color: green;
+
+            font-weight: bold;
+
+        }
+
+        button {
+
+            background-color: gold;
+
+            border: none;
+
+            padding: 10px 20px;
+
+            cursor: pointer;
+
+        }
+
+        footer {
+
+            background-color: #222222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+
+            margin-top: 30px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>CAR WASH MANAGEMENT SYSTEM</h1>
+
+    <p>Find and Book Your Car Wash Easily</p>
+
+</header>
+
+<nav>
+
+    <a href="index.html">Home</a>
+
+    <a href="#companies">Companies</a>
+
+    <a href="services.html">Services</a>
+
+    <a href="booking.html">Booking</a>
+
+    <a href="customer-register.html">Customer Register</a>
+
+    <a href="company-register.html">Company Register</a>
+
+    <a href="admin-dashboard.html">Admin</a>
+
+    <a href="#contact">Contact</a>
+
+</nav>
+
+<div class="welcome">
+
+    <h2>Welcome to Car our Wash Management System</h2>
+
+    <p>Find nearby car wash companies and choose the best service for your car.</p>
+
+    <input type="text" placeholder="Enter your location">
+
+    <button onclick="location.href='services.html'">View Services</button>
+</div>
+<div class="companies" id="companies">
+
+    <h2>Available Car Wash Companies</h2>
+
+    <div class="company">
+
+        <h3>Premium Car Wash</h3>
+
+        <p>Exterior Wash</p>
+
+        <p class="price">200 ETB</p>
+
+        <p>Interior Wash</p>
+
+        <p class="price">250 ETB</p>
+
+        <p>Full Wash</p>
+
+        <p class="price">400 ETB</p>
+
+        <a href="booking.html">Book Now</a>
+
+    </div>
+
+    <div class="company">
+
+        <h3>Smart Car Wash</h3>
+
+        <p>Exterior Wash</p>
+
+        <p class="price">250 ETB</p>
+
+        <p>Interior Wash</p>
+
+        <p class="price">300 ETB</p>
+
+        <p>Full Wash</p>
+
+        <p class="price">450 ETB</p>
+
+        <a href="booking.html">Book Now</a>
+
+    </div>
+
+    <div class="company">
+
+        <h3>Royal Car Wash</h3>
+
+        <p>Exterior Wash</p>
+
+        <p class="price">300 ETB</p>
+
+        <p>Interior Wash</p>
+
+        <p class="price">350 ETB</p>
+
+        <p>Full Wash</p>
+
+        <p class="price">500 ETB</p>
+
+        <a href="booking.html">Book Now</a>
+
+    </div>
+
+</div>
+
+<footer id="contact">
+
+    <h3>Car Wash Management System</h3>
+
+    <p>Connecting customers with car wash companies.</p>
+
+    <p>Copyright 2026</p>
+
+</footer>
+
+</body>
+
+</html>
