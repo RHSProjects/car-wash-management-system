@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Car Wash Booking</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial;
+
+            background-color: #f2f2f2;
+
+            margin: 0;
+
+        }
+
+        nav {
+
+            background-color: #222222;
+
+            padding: 15px;
+
+            text-align: center;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin: 10px;
+
+        }
+
+        h1 {
+
+            background-color: #222222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+
+            margin: 0;
+
+        }
+
+        h2 {
+
+            text-align: center;
+
+        }
+
+        form {
+
+            background-color: white;
+
+            width: 420px;
+
+            margin: 30px auto;
+
+            padding: 25px;
+
+            border-radius: 8px;
+
+        }
+
+        label {
+
+            display: block;
+
+            margin-top: 15px;
+
+        }
+
+        input, select {
+
+            width: 100%;
+
+            padding: 10px;
+
+            margin-top: 5px;
+
+            box-sizing: border-box;
+
+        }
+
+        button {
+
+            background-color: #FFD700;
+
+            padding: 12px;
+
+            border: none;
+
+            width: 100%;
+
+            margin-top: 20px;
+
+            cursor: pointer;
+
+            font-size: 16px;
+
+        }
+
+        button:hover {
+
+            background-color: orange;
+
+        }
+
+        footer {
+
+            background-color: #222222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 15px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<nav>
+
+
+    <a href="index.html#companies">Companies</a>
+
+    <a href="customer-register.html">Customer Register</a>
+
+    <a href="booking.html">Booking</a>
+
+    <a href="company-register.html">Company Register</a>
+
+    <a href="admin-dashboard.html">Admin</a>
+
+    <a href="services.html">Services</a>
+    
+    
+</nav>
+
+<h1>Car Wash Booking</h1>
+
+<form>
+
+    <h2>Booking Information</h2>
+
+    <label>Customer Name</label>
+
+    <input type="text" placeholder="Enter your full name" required>
+
+    <label>Phone Number</label>
+
+    <input type="tel" placeholder="Enter your phone number" required>
+
+    <label>Vehicle Type</label>
+
+    <select required>
+
+        <option value="">Select vehicle type</option>
+
+        <option>Car</option>
+
+        <option>SUV</option>
+
+        <option>Pickup</option>
+
+        <option>Minibus</option>
+
+        <option>Truck</option>
+
+    </select>
+
+    <label>Vehicle Plate Number</label>
+
+    <input type="text" placeholder="Enter plate number" required>
+
+    <label>Select Car Wash Company</label>
+
+    <select required>
+
+        <option value=“”>Choose a company</option>
+
+        <option>Premium Car Wash - Bole</option>
+
+        <option>Smart Car Wash - Kazanchis</option>
+
+        <option>Royal Car Wash - Saris</option>
+
+    </select>
+
+    <label>Choose Service</label>
+
+    <select required>
+
+        <option value="">Select service</option>
+
+        <option>Exterior Cleaning</option>
+
+        <option>Interior Cleaning</option>
+
+        <option>Full Car Wash</option>
+
+    </select>
+
+    <label>Booking Date</label>
+
+    <input type="date" required>
+
+    <label>Booking Time</label>
+
+    <input type="time" required>
+
+    <label>Additional Information</label>
+
+    <input type="text" placeholder="Any special request">
+
+    <button type="button">Submit Booking</button>
+
+</form>
+
+<footer>
+
+    <p>Car Wash Management and Booking System</p>
+
+</footer>
+
+</body>
+
+</html>
